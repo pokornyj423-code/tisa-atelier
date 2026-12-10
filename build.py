@@ -192,8 +192,8 @@ cart = '''
 <div class="sum" id="cart-sum" style="display:none"><div class="t"><span>Celkem</span><b style="font-weight:400" id="total">0</b></div><p class="note" style="margin:0 0 20px">Doprava a platba se doplní při spuštění prodeje.</p><button class="btn btn-d btn-w" id="order" type="button">Objednat</button></div>
 <div style="height:100px"></div></div>
 <dialog id="preview-dlg"><h3>Tohle je zatím náhled</h3><p>Prodej se spouští brzy a objednávky zatím nepřijímáme. Nic se neodeslalo ani neúčtovalo. Dejte nám vědět, že vás zajímáme, a ozveme se, až bude možné nakoupit.</p>
-<div class="acts"><a class="btn btn-d" href="mailto:%s?subject=%s">Napsat na %s</a><a class="btn" style="border-color:var(--ink)" href="index.html#nl-form" data-close>Newsletter</a><button class="btn" style="border-color:var(--ink)" data-close type="button">Zavřít</button></div></dialog>
-''' % (E, "Zájem%20o%20TIŠA", E)
+<div class="acts"><a class="btn btn-d" href="mailto:%s?subject=%s">Napsat nám</a><a class="btn" style="border-color:var(--ink)" href="index.html#nl-form" data-close>Newsletter</a><button class="btn" style="border-color:var(--ink)" data-close type="button">Zavřít</button></div></dialog>
+''' % (E, "Zájem%20o%20TIŠA")
 page("kosik.html", "Košík | TIŠA", "Váš košík v ukázkovém e-shopu TIŠA.", cart)
 
 # O ZNACCE
